@@ -53,9 +53,8 @@ cost function without iteration.
 
 ## Project structure
 
-- `gradient-descent.py`: The iterative optimization engine.
-- `linear-regression.py`: The analytical regression model.
-- `test.xlsx`: Sample dataset for validation.
+- `gradient-descent.py`: The iterative optimization engine (reads `../../data/raw/test.xlsx`).
+- `linear-regression.py`: The analytical regression model (reads `../../data/raw/test.xlsx`).
 
 ## Installation and deployment
 
@@ -68,9 +67,10 @@ cost function without iteration.
    ```bash
    pip install pandas numpy matplotlib openpyxl
    ```
-3. Execute the model:
+3. Execute the model from `labs/02-regression/`:
    ```bash
-   python gradient-descent.py
+   cd labs/02-regression
+   python3 gradient-descent.py
    ```
 
 ---

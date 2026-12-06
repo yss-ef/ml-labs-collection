@@ -9,7 +9,7 @@ key risk factors influencing student outcomes in high school mathematics and lan
 ## Project Structure
 
 ```text
-subject-03-student-success/
+03-student-success/
 ├── README.md                          # Technical specification and architecture overview
 ├── student-success-analysis.ipynb     # Interactive exploratory, clustering, and modeling notebook
 ├── data/                              # Benchmark student performance datasets
@@ -64,12 +64,13 @@ subject-03-student-success/
 
 ### 1. Running the Machine Learning Notebook
 ```bash
+cd projects/03-student-success
 jupyter notebook student-success-analysis.ipynb
 ```
 
 ### 2. Launching the Interactive Web Application
 ```bash
-cd web-app
+cd projects/03-student-success/web-app
 pip install -r requirements.txt
 python3 app.py
 ```

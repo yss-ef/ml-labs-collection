@@ -9,7 +9,7 @@ profiles.
 ## Project Structure
 
 ```text
-subject-01-ecommerce/
+01-ecommerce-segmentation/
 ├── README.md                          # Technical specification and segmentation analysis
 ├── customer-segmentation.ipynb        # Interactive data science notebook
 ├── customer-segmentation-report.pptx  # Executive briefing and strategic presentation
@@ -24,7 +24,7 @@ subject-01-ecommerce/
 ### File Responsibilities
 
 - **`customer-segmentation.ipynb`**: Complete executable Python pipeline evaluating exploratory distributions, Elbow method inertia curves, silhouette validation scores, K-Means cluster fitting, and Agglomerative Hierarchical Clustering.
-- **`customer-segmentation-report.pptx`**: Commercial analysis translating mathematical clusters into marketing personas (e.g., High-Income/High-Spenders vs Budget-Conscious).
+- **`customer-segmentation-report.pptx`**: Commercial analysis translating mathematical clusters into marketing personas (for example, High-Income/High-Spenders vs Budget-Conscious).
 
 ---
 
@@ -68,7 +68,7 @@ Raw Customer Demographic Data
 Launch Jupyter and open the notebook:
 
 ```bash
-cd mini-projects/subject-01-ecommerce
+cd projects/01-ecommerce-segmentation
 jupyter notebook customer-segmentation.ipynb
 ```
 

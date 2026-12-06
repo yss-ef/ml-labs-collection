@@ -30,7 +30,8 @@ The collection features lab assignments from the Machine Learning course:
 
 1. Clone the repository:
    ```bash
-   git clone git@github.com:yss-ef/machine-learning-portfolio.git
+   git clone git@github.com:ind4x/machine-learning-lab.git
+   cd machine-learning-lab/labs/04-course-labs
    ```
 2. Install dependencies:
    ```bash

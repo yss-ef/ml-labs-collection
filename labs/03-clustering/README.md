@@ -43,7 +43,8 @@ unsupervised models:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yss-ef/machine-learning-portfolio.git
+   git clone https://github.com/ind4x/machine-learning-lab.git
+   cd machine-learning-lab/labs/03-clustering
    ```
 2. Install dependencies:
    ```bash

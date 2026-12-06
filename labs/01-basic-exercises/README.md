@@ -19,11 +19,9 @@ structured programming:
 
 ## Project structure
 
-- `knn-basics.py`: Fundamental logic exercise.
-- `decision-tree-basics.py`: Data manipulation exercise.
-- `preprocessing-foundations.py`: Main execution script.
-- `np/`: NumPy specific exercises.
-- `pd/`: Pandas specific exercises.
+- `knn-basics.py`: K-Nearest Neighbors classification exercise.
+- `decision-tree-basics.py`: Decision Tree classification exercise.
+- `preprocessing-foundations.py`: Data preprocessing and transformation script.
 
 ## Getting started
 
@@ -33,13 +31,13 @@ structured programming:
 
 ### Installation
 
-1. Clone the repository:
+1. Navigate to the lab directory from the repository root:
    ```bash
-   git clone git@github.com:yss-ef/ml-basics-exercises.git
+   cd labs/01-basic-exercises
    ```
-2. Execute the main script:
+2. Execute a script:
    ```bash
-   python preprocessing-foundations.py
+   python3 preprocessing-foundations.py
    ```
 
 ---

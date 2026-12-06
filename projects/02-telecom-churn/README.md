@@ -9,7 +9,7 @@ cohorts and identifying primary drivers of account churn.
 ## Project Structure
 
 ```text
-subject-02-telecom/
+02-telecom-churn/
 ├── README.md                          # Technical specification and model benchmarks
 ├── telecom-churn-prediction.ipynb     # Interactive machine learning pipeline notebook
 └── telecom-churn-report.pptx          # Executive slides summarizing model accuracy and retention KPIs
@@ -57,7 +57,7 @@ Raw Subscriber Data (Contract Type, Monthly Charges, Tech Support, Tenure)
 Launch Jupyter and run the notebook:
 
 ```bash
-cd mini-projects/subject-02-telecom
+cd projects/02-telecom-churn
 jupyter notebook telecom-churn-prediction.ipynb
 ```
 
